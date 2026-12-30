@@ -46,6 +46,8 @@ export default function DrawerNavigator() {
                 component={SettingsScreen}
             />
 
+            
+
         </Drawer.Navigator>
     );
 }
